@@ -212,5 +212,4 @@ PYTHONPATH=. pytest tests/ -v
 
 ## Attribution & License
 
-- **Original Project & Author:** Based on [ANN-Binary-Classification-Using-make_moons](https://github.com/vishal-cse185/ANN-Binary-Classification-Using-make_moons) by **vishal-cse185**.
 - **License Notice:** The original repository does not include a `LICENSE` file. Please retain original author attribution and respect copyright terms before public redistribution.
